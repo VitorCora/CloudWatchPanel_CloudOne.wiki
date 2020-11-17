@@ -17,19 +17,19 @@ By default the only log stream that is going to be shared is the ips events, tha
 * * It is necessary to deploy the code before the:
               # -- END VTPS CLOUDWATCH
 * * The following code is in YAML format and need to be added to all the appliances that will be deployed:
-* *edit
-* *"- |
-log
-""- |
-cloudwatch inspection-event enable
-""- |
-exit
-'- |
-commit
-"- |
-exit
-''- |
-save-config -y
+* edit
+* - |
+* log
+* - |
+* cloudwatch inspection-event enable
+* - |
+* exit
+* - |
+* commit
+* - |
+* exit
+* - |
+* save-config -y
 ** You will need to adjust the lines**
 
 * 2nd - CLI commands directly in the Network Security instance
